@@ -236,6 +236,7 @@ bounce
 bounce beat
 bouncy techno
 bouyon
+bovver rock
 boyfriend country
 bozlak
 brass band
@@ -346,6 +347,7 @@ chamarrita rioplatense
 chamber folk
 chamber pop
 champeta
+chanchona
 changa tuki
 change ringing
 changjak gugak
@@ -410,6 +412,7 @@ classic rock
 classical
 classical crossover
 classical period
+cleveland-style polka
 close harmony
 cloud rap
 club
@@ -573,6 +576,7 @@ desert rock
 desgarrada
 detroit techno
 detroit trap
+deutscher krach
 dhaanto
 dhol tasha
 dhrupad
@@ -747,6 +751,7 @@ forró
 forró de favela
 forró eletrônico
 forró universitário
+foxtrot
 frapcore
 frat rap
 frat rock
@@ -1484,6 +1489,7 @@ ori deck
 oriental ballad
 orkes gambus
 orthodox pop
+osare kei
 outlaw country
 outrun
 outsider house
@@ -2006,6 +2012,7 @@ terrorcore
 tex-mex
 texas blues
 texas country
+text-sound composition
 thai classical
 thall
 theme and variations
@@ -2204,6 +2211,7 @@ zeuhl
 zeybek
 zhongguo feng
 ziglibithy
+zikiri
 zinli
 znamenny chant
 zoblazo
